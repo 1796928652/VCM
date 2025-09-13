@@ -1,0 +1,6 @@
+<launch>
+  <node pkg="pcl_ros" type="pointcloud_to_pcd" name="save_pcd" output="screen">
+    <param name="prefix" value="/home/nuc-zj/桌面/AHH/pcd/"/>
+    <remap from="input" to="/point_lio/body_cloud" />
+  </node>
+</launch>
